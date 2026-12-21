@@ -16,6 +16,8 @@ The path follows two applications in the fictional **Bike Dataspace**. A team at
 
 You should be comfortable with HTTP APIs, JSON, and access tokens. You do not need to know the internals of the Eclipse Dataspace Components.
 
+> Want to get started quickly with data plane development? Try out the [data plane skill](https://github.com/eclipse-dataspace-hub/data-plane-skill).
+
 ## What you will be able to do
 
 After this path you can:
